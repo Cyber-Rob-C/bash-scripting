@@ -1,3 +1,17 @@
-!#/bin/bash
+#!/bin/bash
 
-
+case $1 in 
+	apple)
+		echo "The Apple is Red."
+		;;
+	banana)
+		echo "The Banana is Yellow."
+		;;
+	kiwi)
+		echo "The Kiwi is Green."
+		;;
+	*)	
+		echo "Usage $0 {apple|banana|kiwi}"
+		exit 1
+		;;
+esac
